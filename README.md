@@ -5,6 +5,9 @@
 Minimal no BS markdown viewer, written in [Golang](https://go.dev).
 Inspired by [imv](https://git.sr.ht/~exec64/imv)
 
+## If you are not much versed in the black box of death (the terminal)
+Then check out [this](./FOR_NON_TERMINAL_USERS.md)
+
 ## Demo
 
 ![Demo](./demo.png)
